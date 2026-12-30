@@ -4,7 +4,7 @@ A lightweight Python CLI tool for **Towers of Babble** that takes a rack of lett
 
 ## Repository Contents
 
-- `finder.py` (or your script filename) — Loads unit data, matches spellable words with wildcard support, and formats unit stats.
+- `word_finder.py` — Loads unit data, matches spellable words with wildcard support, and formats unit stats.
 - `TowersOfBabble.zip` — Archive containing `units.json` (extract this before running the script).
 
 ## Requirements
