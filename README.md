@@ -30,9 +30,6 @@ A lightweight Python CLI tool for **Towers of Babble** that takes a rack of lett
    ```text
    Enter your letters (use '?' for wildcards, 'q' to quit): atower?
    Filter kind [all/tower/harvester/mod]: tower
-
-   Found 12 unit words. Top 25 longest:
-    5 | TOWER            | TOWER            | pts:  8 | bud:  120 | DMG 25 (12.5 DPS), Range 4, CD 2.0s, HP 100, Armor 5
    ```
 
 ## Features
