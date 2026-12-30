@@ -55,8 +55,3 @@ The loader expects a JSON object with a top-level `"units"` array. Fields read b
 | `deltas` | `MODIFIER_*` summary | List of objects with `stat`, `op` (`add`, `mult`, or other), and `value` |
 | `specials` | All units | List of objects with `name` and `value` |
 
-## Notes & Caveats
-
-- **Path assumption**: `units_file = "units.json"` is currently hardcoded in `__main__`, so `units.json` must be in your working directory (or updated in code).
-- **`kind_map` quirk**: Calling `find_matching_units(..., kind_filter=...)` directly with `kind_input == "mod"` wouldn't match both modifier kinds, though the interactive loop works around this by filtering `kind.startswith("MODIFIER")` after matching.
-- **Missing `word` key**: Output lines read `u["word"]` directly, so every entry in `units.json` should include a `word` field.
