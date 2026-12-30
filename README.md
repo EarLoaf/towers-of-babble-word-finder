@@ -5,7 +5,7 @@ A lightweight Python CLI tool for **Towers of Babble** that takes a rack of lett
 ## Repository Contents
 
 - `word_finder.py` — Loads unit data, matches spellable words with wildcard support, and formats unit stats.
-- `TowersOfBabble.zip` — Archive containing `units.json` (extract this before running the script).
+- `units.zip` — Archive containing `units.json` (extract this before running the script).
 
 ## Requirements
 
@@ -13,10 +13,10 @@ A lightweight Python CLI tool for **Towers of Babble** that takes a rack of lett
 
 ## Quick Start
 
-1. Extract `units.json` from `TowersOfBabble.zip` into the same directory as the script:
+1. Extract `units.json` from `units.zip` into the same directory as the script:
 
    ```bash
-   unzip TowersOfBabble.zip units.json
+   unzip units.zip units.json
    ```
 
 2. Run the script:
